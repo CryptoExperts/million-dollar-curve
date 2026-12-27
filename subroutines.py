@@ -151,7 +151,7 @@ def embedding_degree(p, q):
     factors = factor(m)
     for f in factors:
         for i in range(f[1]):
-            if (p^(m // f[0])) % q == 1:
+            if pow(p, m // f[0], q) == 1:
                 m = m // f[0]
 
     return m
